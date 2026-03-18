@@ -1,16 +1,15 @@
 public class HelloApp {
 
-public static void main(String[] args) {
-// Default name
-String name = "World";
+    public static void main(String[] args) {
 
-// Check if a name is provided as a command-line argument
-if (args. length > 0) {
-name = args [0]; // Use the provided name
+        String message;
+        if (args.length > 0) {
+            String names = String.join(", ", args);
+            message = "Hello, " + names + "!";
+        } else {
+            message = "Hello, World!";
+        }
 
-}
-
-System. out.println("Hello, " + name + "!");
-
-}
+        System.out.println(message);
+    }
 }
